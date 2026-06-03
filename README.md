@@ -409,6 +409,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[Google Search Console](https://github.com/ahonn/mcp-server-gsc)** - A Model Context Protocol (MCP) server providing access to Google Search Console.
 - **[GitHub Repos Manager MCP Server](https://github.com/kurdin/github-repos-manager-mcp)** - Token-based GitHub automation management. No Docker, Flexible configuration, 80+ tools with direct API integration.
 - **[gotoolkits/wecombot](https://github.com/gotoolkits/mcp-wecombot-server.git)** - 🏎️ ☁️ An MCP server application that sends various types of messages to the WeCom group robot.
+- **[Grok MCP](https://github.com/VasiHemanth/grok-mcp)** - Live X (Twitter) and web search for any coding agent (Claude Code, Codex, Cursor) through your existing Grok subscription. Exposes a grok_search tool, no X API key needed.
 - **[Gru Sandbox](https://github.com/babelcloud/gru-sandbox)** - Gru-sandbox(gbox) is an open source project that provides a self-hostable sandbox for MCP integration or other AI agent usecases.
 - **[gx-mcp-server](https://github.com/davidf9999/gx-mcp-server)** - Expose Great Expectations data validation and
   quality checks as MCP tools for AI agents. Load datasets, create validation suites, run data quality checks, and
